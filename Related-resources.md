@@ -1,3 +1,4 @@
+* [Composable 3D Web](https://joshcarpenter.ca/composable-3d-web/)
 * Google's [&lt;model-viewer> explainer](https://modelviewer.dev/)
 * [Render Fidelity Comparison Results](https://modelviewer.dev/fidelity/)
 * [glTF Runtime 3D Asset Delivery](https://www.khronos.org/gltf/)
