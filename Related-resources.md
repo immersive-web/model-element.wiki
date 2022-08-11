@@ -1,11 +1,11 @@
 ## General 
 
 * [Composable 3D Web](https://joshcarpenter.ca/composable-3d-web/)
+* [Vieweing Augment Reality Assets in Safari for iOS](https://webkit.org/blog/8421/viewing-augmented-reality-assets-in-safari-for-ios/)
 
 ## Accessibility
 
 * [3D Model accessibility](https://scottvinkle.me/blogs/work/3d-model-accessibility)
-* [Vieweing Augment Reality Assets in Safari for iOS](https://webkit.org/blog/8421/viewing-augmented-reality-assets-in-safari-for-ios/)
 
 ## Related tech
 * Google's [&lt;model-viewer> explainer](https://modelviewer.dev/)
